@@ -1,0 +1,101 @@
+<app-navbar-auth></app-navbar-auth>
+
+<body>
+    <section class="section-1">
+        <div>
+            <div class="informations">
+                <div class="info-ellipse">
+                    <div class="info-circle-1"></div>
+                    <div class="info-circle-2"></div>
+                    <div class="info-circle-3"></div>
+                </div>
+                <div class="info-words">
+                    <div class="words-part-1">
+                        <p>{{ testTitle }}</p>
+                        <span>{{ description }}</span>
+                    </div>
+                    <div class="words-part-2">
+                        <img src="./assets/images/exam_3319602 1.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-2">
+        <div class="section-2-contain">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-sm-12" *ngFor="let card of cards; let i = index">
+                        <div class="card">
+                            <div class="card-header">
+                                <i class="fa-solid fa-volume-high"></i>
+                                <p>{{ card.title }}</p>
+                            </div>
+                            <div class="card-body">
+                                <h5 [innerHTML]="card.content"></h5>
+                                <div class="card-footer">
+                                    <div class="audio-recorder">
+                                        <div class="audio-btn-display-firdt d-flex column-gap-2">
+                                            <!-- زر لتشغيل التسجيل -->
+                                            <button (click)="startRecording(i)" [disabled]="card.isRecording"
+                                                class="record-button">
+                                                <i class="fa fa-microphone"></i> تسجيل
+                                            </button>
+
+                                            <!-- زر لإيقاف التسجيل -->
+                                            <button (click)="stopRecording(i)" [disabled]="!card.isRecording"
+                                                class="stop-button">
+                                                إيقاف التسجيل
+                                            </button>
+                                            <!-- زر لتشغيل التسجيل -->
+                                            <button (click)="playRecording(i)"
+                                                *ngIf="card.isRecorded && !card.isRecording " class="play-button">
+                                                تشغيل التسجيل
+                                            </button>
+
+                                            <!-- زر لحذف التسجيل -->
+                                            <button (click)="deleteRecording(i)"
+                                                *ngIf="card.isRecorded && !card.isRecording " class="delete-button">
+                                                حذف التسجيل
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="wave-cnaves d-flex justify-content-center">
+                                    <canvas *ngIf="card.isRecording" #waveCanvas class="wave-canvas"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </section>
+
+    <section class="section-3">
+        <div class="wave">
+            <div class="next-btn text-center">
+                <ng-content  select="[additional-buttons]"></ng-content>
+                <!-- <button class="btn main-btn" [routerLink]="previousRoute"><i class="fas fa-arrow-left"></i>{{ previousButtonText }}</button> -->
+                <button class="btn main-btn" [routerLink]=" nextRoute ">{{ nextButtonText }}</button>
+            </div>
+            <div class="wave-image">
+                <img loading="lazy" class="w-100" src="./assets/images/wave-7.webp" alt="wave">
+            </div>
+        </div>
+
+
+        <!-- <div class="wave">
+            <div class="next-btn text-center">
+                <p><i class="fas fa-arrow-left"></i>السابق</p>
+                <ng-content select="[previouse-btn]"></ng-content>
+                <button class="btn main-btn" routerLink="/ra-test">التالي <i
+                        class="fas fa-arrow-right"></i></button>
+            </div>
+        </div> -->
+
+
+    </section>
+
+</body>

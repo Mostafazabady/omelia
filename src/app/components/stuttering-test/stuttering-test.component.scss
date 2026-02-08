@@ -1,0 +1,233 @@
+.section-1 {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.informations {
+    display: flex;
+    background: linear-gradient(180deg, #9A69D8 0%, #DBA6F7 100%);
+    width: 100%;
+    height: 159px;
+    border-radius: 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.info-words {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    text-align: end;
+    column-gap: 30px;
+}
+.info-words p {
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.94px;
+    color: #FFFFFF;
+}
+.info-words span {
+    font-family: Montserrat;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18.29px;
+    color: #37474F;
+}
+
+.words-part-2 img {
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 50%;
+    border: 8px solid #CFAFF9E5;
+    box-shadow: 0px 0px 0px 7px #9A69D880;
+}
+
+
+
+
+.info-circle-1 {
+    position: absolute;
+    width: 107px;
+    height: 90px;
+    border-radius: 50%;
+    top: 94px;
+    left: 159px;
+    background: linear-gradient(314.34deg, rgba(219, 166, 247, 0.28) 13.8%, rgba(154, 105, 216, 0.35) 68.06%);
+    box-shadow: 0px 4px 10px 0px #9A69D880;
+    z-index: 999999999999999;
+}
+.info-circle-2 {
+    position: absolute;
+    width: 70px;
+    height: 40px;
+    border-radius: 50%;
+    top: 91px;
+    left: 300px;
+    background: linear-gradient(314.34deg, rgba(219, 166, 247, 0.28) 13.8%, rgba(154, 105, 216, 0.35) 68.06%);
+    box-shadow: 0px 4px 10px 0px #9A69D880;
+    z-index: 999999999999999999;
+
+}
+.info-circle-3 {
+    position: absolute;
+    width: 50px;
+    height: 25px;
+    border-radius: 50%;
+    top: 163px;
+    left: 300px;
+    background: linear-gradient(314.34deg, rgba(219, 166, 247, 0.28) 13.8%, rgba(154, 105, 216, 0.35) 68.06%);
+    box-shadow: 0px 4px 10px 0px #9A69D880;
+    z-index: 999999999999999;
+
+}
+
+// start section 2 //
+
+.section-2 {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 40px;
+}
+
+
+
+// start mic record //
+
+.audio-recorder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .record-button, .stop-button, .play-button, .delete-button {
+    background-color: #9A69D8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .record-button:disabled, .stop-button:disabled, .play-button:disabled, .delete-button:disabled {
+    background-color: #ccc;
+  }
+  
+  .wave-canvas {
+    border: 1px solid #9A69D8;
+    width: 300px;
+    height: 100px;
+  }
+  
+  button i {
+    margin-right: 5px;
+  }
+  
+  // end mic record 
+
+.card {
+    margin-top: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 15px 0px #9A69D880;
+    padding: 20px;
+}
+  .card-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+    padding: 0;
+    padding-top: 10px;
+    background-color: #ffffff;
+    border-radius: 30px;
+
+}
+  .card-header p {
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 600;
+    color: #9A69D8;
+}
+  .card-header i {
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.card-body h5 {
+    font-family: Montserrat;
+    font-size: 55px;
+    font-weight: 600;
+    line-height: 67.05px;
+    text-align: center;
+}
+.card-body span {
+    font-family: Montserrat;
+    font-size: 55px;
+    font-weight: 600;
+    line-height: 67.05px;
+    color: #DBA6F7 
+}
+
+.card-footer {
+    background-color: #ffffff;
+    border-radius: 30px;
+}
+
+
+
+//start wave section//
+.wave {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  // position: relative;
+  flex-direction: column;
+  padding-top: 40px;
+}
+
+
+
+// .wave-image p {
+//   position: absolute;
+//   bottom: 45px;
+//   left: 85px;
+//   cursor: pointer;
+//   font-size: 30px;
+// }
+
+.next-btn {
+  display: flex;
+}
+
+.next-btn button {
+  // position: absolute;
+  // bottom: 145px;
+  // right: 125px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.main-btn {
+  width: 200px;
+  height: 45px;
+  border-radius: 30px;
+}
+
+
+
+@media (max-width: 868px) {
+  .next-btn p {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    cursor: pointer;
+    font-size: 30px;
+    color: #ffffff;
+  }
+  
+}

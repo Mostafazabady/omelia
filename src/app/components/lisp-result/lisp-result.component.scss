@@ -1,0 +1,171 @@
+.section-1 {
+    width: 100%;
+    height: 100%;
+}
+
+.section-1-contain {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.circle-design {
+    width: 527px;
+    height: 433px;
+    position: fixed;
+    left: -63px;
+    top: -89px;
+    border-radius: 50%;
+    transform: rotate(151deg);
+    background: linear-gradient(125.64deg, rgba(225, 196, 255, 0) -19.3%, #E1C4FF -19.29%, rgba(225, 196, 255, 0) 6.79%, rgba(225, 196, 255, 0.482487) 37.16%, rgba(225, 196, 255, 0) 89.78%);
+    z-index: 9;
+}
+
+.speak-map {
+    width: 70%;
+    height: 414px;
+    top: 79px;
+    left: 249.17px;
+    border-radius: 15px;
+    border: 1px 0px 0px 0px;
+    border: 1px solid #DBA6F7;
+    box-shadow: 0px 4px 10px 0px #9A69D833;
+}
+
+.speak-map p {
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 15px;
+    color: #9A69D8;
+}
+
+
+.list-group {
+    border: 1px solid #DBA6F7;
+    box-shadow: 0px 4px 10px 0px #9A69D833;
+    border-radius: 20px;
+    width: 100%;
+}
+
+
+
+.list-group .list-group-item  {
+    display: flex;
+    justify-content:flex-end;
+    border: 1px solid #E1C4FF;
+    box-shadow: 0px 1px 1px 0px #DBA6F7;
+    z-index: 9999999;
+}
+
+.user-name-img img {
+    padding-left: 30px;
+}
+.user-name-img p {
+    font-family: Montserrat;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 28.04px;
+    color: #455A64;
+    padding-left: 25px;
+}
+
+.list-group .list-group-item   {
+    font-family: Montserrat;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 14px;
+    color: #455A64;
+    align-items: end;
+}
+
+.reuslt-part-one {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 10px 20px 0 0;
+}
+
+.reuslt-part-one p {
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 10px;
+    color: #9A69D8;
+}
+
+.reuslt-part-one .span-1{
+    font-family: Montserrat;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 14px;
+    color: #455A64;
+}
+
+.result-part-two {
+    padding-top: 20px;
+}
+.letters-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: self-end;
+    padding: 0px 30px 20px 0;
+}
+
+
+.letters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    margin: 0px 10px 10px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #9A69D8 0%, #DBA6F7 100%);
+    text-align: center;
+    color: #fff;
+}
+
+.special-letter {
+    background: #fff ;
+    color: black ;
+    border: 1px solid;
+    border: linear-gradient(180deg, #9A69D8 0%, #DBA6F7 100%);
+
+}
+
+
+
+.last-item {
+    display: flex;
+    padding: 20px 20px 0;
+    text-align: end;
+    flex-direction: column;
+    border: 1px solid #E1C4FF;
+    box-shadow: 0px 1px 1px 0px #DBA6F7;
+}
+.list-group .last-item p  {
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.94px;
+    color: #9A69D8;
+}
+.list-group .last-item span{
+    font-family: Montserrat;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 15px;
+    color: #455A64;
+}
+
+
+
+@media (max-width: 868px) {
+    .speak-map {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+  }

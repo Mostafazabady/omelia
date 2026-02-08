@@ -1,0 +1,65 @@
+<app-navbar-auth></app-navbar-auth>
+<body>
+    <section class="section-1">
+        <div class="section-1-contain">
+            <div class="circle-design"></div>
+            <div class="signUp-info">
+                <div class="signUp-img">
+                    <div class="avatar-container">
+                        <img loading="lazy" [src]="avatarUrl" alt="الصورة الشخصية للدكتور" class="avatar-img" (click)="viewImage()">
+                        <label for="upload-image" class="camera-icon">
+                            <i class="fas fa-camera"></i>
+                        </label>
+                        <input type="file" id="upload-image" accept="image/*" (change)="changeImage($event)">
+                      </div>
+                      
+                      <!-- Popup Modal for Viewing Image -->
+                      <div *ngIf="isModalOpen" class="modal" (click)="closeModal()">
+                        <span class="close">&times;</span>
+                        <img loading="lazy" [src]="avatarUrl" alt="الصورة الشخصية للدكتور" class="modal-content">
+                      </div>                
+                </div>
+                <div class="signUp-form">
+                    <h2 class="text-main">تعديل المعلومات الشخصية</h2>
+                    <form [formGroup]="signUpForm">
+                        <div class="form-item pt-2">
+                            <input type="text" formControlName="firstName" class="form-control fontAwesome" placeholder="&#xf007;  الأسم الاول "  dir="rtl">
+                            <div *ngIf="signUpForm.get('firstName')?.errors && (signUpForm.get('firstName')?.touched || signUpForm.get('firstName')?.value.length > 0)" class="alert alert-danger">
+                                <p *ngIf="signUpForm.get('firstName')?.getError('required')">الاسم مطلوب</p>
+                                <p *ngIf="signUpForm.get('firstName')?.getError('minlength')">الاسم يجب ان يكون الاقل 3 حروف</p>
+                                <p *ngIf="signUpForm.get('firstName')?.getError('maxlength')">عذرا الحد الاقصي للاسم 25 حرف</p>
+                            </div>
+                        </div>
+                        <div class="form-item pt-2">
+                            <input type="text" formControlName="lastName" class="form-control fontAwesome" placeholder="&#xf007;  الأسم الاخير "  dir="rtl">
+                            <div *ngIf="signUpForm.get('lastName')?.errors && (signUpForm.get('lastName')?.touched || signUpForm.get('lastName')?.value.length > 0)" class="alert alert-danger">
+                                <p *ngIf="signUpForm.get('lastName')?.getError('required')">الاسم مطلوب</p>
+                                <p *ngIf="signUpForm.get('lastName')?.getError('minlength')">الاسم يجب ان يكون الاقل 3 حروف</p>
+                                <p *ngIf="signUpForm.get('lastName')?.getError('maxlength')">عذرا الحد الاقصي للاسم 25 حرف</p>
+                            </div>
+                        </div>
+                        <div class="form-item pt-2">
+                            <input  type="email" formControlName="email" class="form-control fontAwesome" placeholder="&#xf0e0;  البريد الالكترونى "  dir="rtl">
+                            <div *ngIf="signUpForm.get('email')?.errors && (signUpForm.get('email')?.touched || signUpForm.get('email')?.value.length > 0)" class="alert alert-danger">
+                                <p *ngIf="signUpForm.get('email')?.getError('required')">الايميل مطلوب</p>
+                                <p *ngIf="signUpForm.get('email')?.getError('email')">صيغة الايميل غير صحيحة </p>
+                            </div>
+                        </div>
+                        <div class="form-item pt-2">
+                            <input type="password" formControlName="password" class="form-control fontAwesome" placeholder="&#xf023;  كلمة المرور "  dir="rtl">
+                            <div *ngIf="signUpForm.get('password')?.errors && (signUpForm.get('password')?.touched || signUpForm.get('password')?.value.length > 0)" class="alert alert-danger">
+                                <p *ngIf="signUpForm.get('password')?.getError('required')"> كلمة السر مطلوبة   </p>
+                                <p *ngIf="signUpForm.get('password')?.getError('pattern')">كلمة السر يجب ان تكون علي الاقل 8 حروف </p>
+                            </div>
+                        </div>
+                        
+                       
+                        <button [disabled]="signUpForm.invalid" type="submit" class="main-btn btn mt-4">حفظ</button>
+                    </form>
+                   
+                </div>
+
+        </div>
+        </div>
+    </section>
+</body>

@@ -1,0 +1,98 @@
+<app-navbar-auth></app-navbar-auth>
+
+<body class="regester-case">
+    <section class="section-1">
+        <div class="section-1-contain">
+            <div class="circle-design"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-sm-12">
+                        <div class="regester-case-form text-center">
+                            <h3>{{"تسجيل حالة جديدة" | translate}}</h3>
+                            <form [formGroup]="regesterCase" (ngSubmit)="checkUserVlaue()">
+                                <div class="regester-case-form-part-1">
+                                    <input type="text" formControlName="name" class="form-control mb-4 fontAwesome"
+                                        placeholder="&#xf007;  الأسم بالكامل   " dir="rtl">
+                                        
+                                    <input type="tel" formControlName="phone" class="form-control mb-4 fontAwesome"
+                                        placeholder="&#xf095;  رقم التلفون " dir="rtl">
+
+                                        <input type="number" formControlName="age" class="form-control mb-4 age fontAwesome"
+                                        placeholder="&#xf0c0;   العمر " dir="rtl">
+
+                                                <select class=" gender form-control mb-4" id="gender" dir="rtl">
+                                                    <option class="seleect main-color fontAwesome" placeholder="&#xf107;">اختر النوع</option>
+                                                    <option class=" opt main-color text-center" value="Male">ذكر</option>
+                                                    <option class=" opt main-color text-center" value="Female">انثي</option>
+                                                </select>
+
+
+
+
+                                    <!-- <div class="dropdown gender form-control mb-4">
+                                        <button class="bg-transparent border-0 dropdown-toggle " type="button" id="triggerId"
+                                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" dir="rtl">
+                                            النوع
+                                        </button>
+                                        <select class="form-control" name="your gender" class="dropdown-menu" formControlName="gender"
+                                            aria-labelledby="triggerId">
+                                            <option value="ذكر" class="dropdown-item main-color text-center"> ذكر </option>
+                                            <div class="dropdown-divider"></div>
+                                            <option value="انثي" class="dropdown-item main-color text-center"> انثي </option>
+                                        </select>
+                                    </div> -->
+
+                                </div>
+                                <button type="submit" class="btn main-btn" data-bs-toggle="modal" data-bs-target="#staticBackdrop"
+                                    (onclick)="checkUserVlaue()"> بدء الاختبار </button>
+            
+                                <!-- Modal -->
+                                <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+                                    tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-centered">
+                                        <div class="modal-content">
+                                            <div class="modal-header d-flex text-center">
+                                                <h5 class="modal-title" id="staticBackdropLabel">قم باجراء اختبار للمشكلة التي يعاني منها المريض لمعرفة مستواه و مساعدته في تحسينها</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-footer d-flex justify-content-center">
+                                                <button type="button" class="btn main-btn " routerLink="/lisp-test" data-bs-dismiss="modal" >بدء اختبار اللثغة</button>
+                                                <button type="button" class="btn main-btn " routerLink="/stuttering-test" data-bs-dismiss="modal">بدء اختبار التلعثم</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-sm-12">
+                        <div class="regester-case-img">
+                            <img loading="lazy" src="./assets/images/regester-case.webp" alt="صورة عبارة عن طبيب في يده ورق تسجيل حالات مرضي ">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+    </section>
+</body>
+
+
+
+
+<!-- 
+
+                            <div  
+                            
+                            data-bs-toggle="popover" data-bs-placement="right"
+                            data-bs-custom-class="custom-popover"
+                            data-bs-title="Custom popover"
+                            data-bs-content="This popover is themed via CSS variables."
+
+                            *ngIf="regesterCase.get('name')?.errors && (regesterCase.get('name')?.touched || regesterCase.get('name')?.value.length > 0)" class="alert alert-danger">
+                                <p *ngIf="regesterCase.get('name')?.getError('required')">الاسم مطلوب</p>
+                                <p *ngIf="regesterCase.get('name')?.getError('minlength')">الاسم يجب ان يكون الاقل 3 حروف</p>
+                                <p *ngIf="regesterCase.get('name')?.getError('maxlength')">عذرا الحد الاقصي للاسم 25 حرف</p>
+                            </div> -->

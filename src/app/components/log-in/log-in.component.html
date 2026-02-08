@@ -1,0 +1,47 @@
+<section class="main-section">
+    <nav class="navbar navbar-expand-sm">
+        <a class="navbar-brand" routerLink="/welcom-page">
+            <img src="./assets/images/logo.webp" alt="لوجو التطبيق عبارة عن بغبغاء">
+            <img src="./assets/images/omelia.webp" alt="لوجو التطبيق عبارة عن كلمة اوميليا">
+        </a>
+    </nav>
+    <div class="signUp-info">
+        <div class="signUp-form">
+            <h2 class="text-main">تسجيل الدخول الي حسابك</h2>
+            <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+                <div class="form-item pt-2">
+                    <input  type="email" formControlName="email" class="form-control fontAwesome" placeholder="&#xf0e0;  البريد الالكترونى "  dir="rtl">
+                    <div *ngIf="loginForm.get('email')?.errors && (loginForm.get('email')?.touched || loginForm.get('email')?.value.length > 0)" class="alert alert-danger">
+                        <p *ngIf="loginForm.get('email')?.getError('required')">الايميل مطلوب</p>
+                        <p *ngIf="loginForm.get('email')?.getError('email')">صيغة الايميل غير صحيحة </p>
+                    </div>
+                </div>
+                <div class="form-item pt-2">
+                    <input type="password" formControlName="password" class="form-control fontAwesome" placeholder="&#xf023;  كلمة المرور "  dir="rtl">
+                    <div *ngIf="loginForm.get('password')?.errors && (loginForm.get('password')?.touched || loginForm.get('password')?.value.length > 0)" class="alert alert-danger">
+                        <p *ngIf="loginForm.get('password')?.getError('required')"> كلمة السر مطلوبة   </p>
+                        <p *ngIf="loginForm.get('password')?.getError('pattern')">كلمة السر يجب ان تكون علي الاقل 8 حروف </p>
+                    </div>
+                </div>
+                <button [disabled]="loginForm.invalid" type="submit" class="main-btn btn mt-4">تسجيل الدخول</button>
+                <p *ngIf="errMsg" class="alert alert-danger mt-1">{{errMsg}}</p>
+                <p class="mt-2 subtitles-color text-center"><a routerLink="/forgetPassword">هل نسيت كلمة المرور ؟</a></p>
+            </form>
+        </div>
+        <div class="signUp-img position-relative">
+            <div class="elipse-2 position-absolute" ></div>
+            <img class="img" src="./assets/images/amico-2.webp" alt="login-image">
+        </div>
+    </div>
+    <div class="elipse position-absolute" ></div>
+    
+
+    
+        <div *ngIf="isLoading" class="loading">
+            <div class="flex">
+            <div class="loader"></div>
+            </div>
+            <div class="load-text">Loading...</div>
+        </div>
+</section>

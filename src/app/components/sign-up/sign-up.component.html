@@ -1,0 +1,62 @@
+<section class="main-section">
+    <nav class="navbar navbar-expand-sm">
+        <a class="navbar-brand" routerLink="/welcom-page">
+            <img src="./assets/images/logo.webp" alt="لوجو التطبيق عبارة عن بغبغاء">
+            <img src="./assets/images/omelia.webp" alt="لوجو التطبيق عبارة عن كلمة اوميليا">
+        </a>
+    </nav>
+    <div class="signUp-info">
+        <div class="signUp-form">
+            <h2 class="text-main">انشاء حساب جديد فى اوميليا</h2>
+            <form [formGroup]="signUpForm" (ngSubmit)="handleForm()">
+                <div class="form-item pt-2">
+                    <input type="text" formControlName="firstName" class="form-control fontAwesome" placeholder="&#xf007;  الأسم الاول "  dir="rtl">
+                    <div *ngIf="signUpForm.get('firstName')?.errors && (signUpForm.get('firstName')?.touched || signUpForm.get('firstName')?.value.length > 0)" class="alert alert-danger">
+                        <p *ngIf="signUpForm.get('firstName')?.getError('required')">الاسم مطلوب</p>
+                        <p *ngIf="signUpForm.get('firstName')?.getError('minlength')">الاسم يجب ان يكون الاقل 3 حروف</p>
+                        <p *ngIf="signUpForm.get('firstName')?.getError('maxlength')">عذرا الحد الاقصي للاسم 25 حرف</p>
+                    </div>
+                </div>
+                <div class="form-item pt-2">
+                    <input type="text" formControlName="lastName" class="form-control fontAwesome" placeholder="&#xf007;  الأسم الاخير "  dir="rtl">
+                    <div *ngIf="signUpForm.get('lastName')?.errors && (signUpForm.get('lastName')?.touched || signUpForm.get('lastName')?.value.length > 0)" class="alert alert-danger">
+                        <p *ngIf="signUpForm.get('lastName')?.getError('required')">الاسم مطلوب</p>
+                        <p *ngIf="signUpForm.get('lastName')?.getError('minlength')">الاسم يجب ان يكون الاقل 3 حروف</p>
+                        <p *ngIf="signUpForm.get('lastName')?.getError('maxlength')">عذرا الحد الاقصي للاسم 25 حرف</p>
+                    </div>
+                </div>
+                <div class="form-item pt-2">
+                    <input  type="email" formControlName="email" class="form-control fontAwesome" placeholder="&#xf0e0;  البريد الالكترونى "  dir="rtl">
+                    <div *ngIf="signUpForm.get('email')?.errors && (signUpForm.get('email')?.touched || signUpForm.get('email')?.value.length > 0)" class="alert alert-danger">
+                        <p *ngIf="signUpForm.get('email')?.getError('required')">الايميل مطلوب</p>
+                        <p *ngIf="signUpForm.get('email')?.getError('email')">صيغة الايميل غير صحيحة </p>
+                    </div>
+                </div>
+                <div class="form-item pt-2">
+                    <input type="password" formControlName="password" class="form-control fontAwesome" placeholder="&#xf023;  كلمة المرور "  dir="rtl" required="">
+                    <div *ngIf="signUpForm.get('password')?.errors && (signUpForm.get('password')?.touched || signUpForm.get('password')?.value.length > 0)" class="alert alert-danger">
+                        <p *ngIf="signUpForm.get('password')?.getError('required')">كلمة السر مطلوبة</p>
+                        <p *ngIf="signUpForm.get('password')?.getError('pattern')">كلمة السر يجب ان تكون علي الاقل 6 حروف</p>
+                    </div>
+                </div>
+                
+               
+                <button [disabled]="signUpForm.invalid" type="submit" class="main-btn btn mt-4">تسجيل الدخول</button>
+                <p *ngIf="errMsg" class="alert alert-danger mt-1">{{errMsg}}</p>
+                <p class="d-flex justify-content-center pt-3"><a routerLink="/login">لدي حساب بالفعل</a></p>
+            </form>
+           
+        </div>
+        <div class="signUp-img">
+            <img class="img" src="./assets/images/amico.webp" alt="signUp-image">
+        </div>
+    </div>
+    <div class="elipse position-absolute" ></div>
+
+        <div *ngIf="isLoading" class="loading">
+            <div class="flex">
+            <div class="loader"></div>
+            </div>
+            <div class="load-text">Loading...</div>
+        </div>
+</section>

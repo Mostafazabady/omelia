@@ -1,0 +1,66 @@
+<app-navbar-auth></app-navbar-auth>
+
+<body>
+    <section class="section-1">
+        <div class="home-contain">
+            <div class="home-info text-center">
+                <h2>{{"مرحباً بك في اوميليا" | translate}} </h2>
+                <p>{{"سوف نساعدك في تشخيص المرضى وعلاج اضطرابات النطق لديهم من خلال مجموعة من الاختبارات والتمارين
+                    الخاصة" | translate}}</p>
+            </div>
+            <div class="home-image">
+                <img loading="lazy" src="./assets/images/doctor.webp" alt="doctor-image">
+            </div>
+        </div>
+        <div class="home-circle-1"></div>
+        <div class="home-circle-2"></div>
+        <div class="home-circle-3"></div>
+    </section>
+    <section class="section-2">
+        <div class="home-section-2-contain container">
+            <div class="row row-gap-4">
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <div class="section-2-card1">
+                        <img loading="lazy" src="./assets/images/card-1.webp" alt="صورة توضح لك ما هو التلعثم و تشرح الاتي احد اضطرابات الكلام التى تعوق تدفق الكلام بشكل طبيعى وهو مشكلة يعانى منها الشخص الذى يتحدث حيث يتردد او يكرر مقاطع او كلمات او عبارات">
+                        <h3 dir="rtl">{{"التلعثم" | translate}}</h3>
+                        <p dir="rtl">{{"احد اضطرابات الكلام التى تعوق تدفق الكلام بشكل طبيعى وهو مشكلة يعانى منها الشخص الذى يتحدث حيث يتردد او يكرر مقاطع او كلمات او عبارات معينة" | translate}}</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <div class="section-2-card2">
+                        <img loading="lazy" src="./assets/images/card-2.webp" alt="صورة توضح لك ما هو التلعثم و تشرح الاتي احد اضطرابات الكلام التى يكون فيها الشخص غير قادر على نطق اصوات محدده مثل (الصاد- السين- الزاي- الراء- القاف- الكاف- الخ) و استبدلالها بأحرف اخرى">
+                        <h3 dir="rtl">{{"اللثغة" | translate}}</h3>
+                        <p dir="rtl">{{"احد اضطرابات الكلام التى يكون فيها الشخص غير قادر على نطق اصوات محدده مثل (الصاد- السين- الزاي- الراء- القاف- الكاف- الخ) و استبدلالها بأحرف اخرى" | translate}}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-3 text-center">
+        <div class="home-section-3-contain container">
+            <div class="home-section-img">
+                <img loading="lazy" src="./assets/images/question.webp" alt="صورة لكي تحفزك هي لكي نبدا رحلتنا">
+            </div>
+            <div class="home-section-info">
+                <h3>{{"هيا لنبدأ رحلتنا معا" | translate}}</h3>
+                <p>{{"يمكنك تسجيل حالات جديدة ومتابعة الحالات الخاصة بك" | translate}}</p>
+                <div class="home-section-3-btn">
+                    <button class="btn main-btn" routerLink="/Register-a-case">{{"تسجيل حالة" | translate}}</button>
+                    <button class="btn main-btn" routerLink="/follow-up-Allcases">{{"متابعة حالة" | translate}}</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<footer class="text-center">
+    <h3>{{"تواصل معنا" | translate}}</h3>
+    <div class="footer-line"></div>
+    <div class="footer-icon">
+        <a href=""><i class="fa-brands fa-instagram"></i></a>
+        <a href=""><i class="fa-brands fa-google"></i></a>
+        <a href=""><i class="fa-brands fa-facebook"></i></a>
+        <a href=""><i class="fa-brands fa-twitter"></i></a>
+        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <p>All Rights Reserved to omilia 2024.</p>
+</footer>

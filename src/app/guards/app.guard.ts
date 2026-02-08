@@ -1,0 +1,11 @@
+import { inject } from '@angular/core';
+import { CanActivateFn,Router } from '@angular/router';
+
+export const appGuard: CanActivateFn = (route, state) => {
+  const _router = inject(Router)
+  if (localStorage.getItem('_token') !== null) {
+    return true;
+  }else{
+    _router.navigate(['/login'])
+  return false;
+  }};

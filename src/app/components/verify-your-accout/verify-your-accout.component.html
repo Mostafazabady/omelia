@@ -1,0 +1,37 @@
+<section class="main-section">
+    <nav class="navbar navbar-expand-sm">
+        <a class="navbar-brand" routerLink="/welcom-page">
+            <img src="./assets/images/logo.webp" alt="لوجو التطبيق عبارة عن بغبغاء">
+            <img src="./assets/images/omelia.webp" alt="لوجو التطبيق عبارة عن كلمة اوميليا">
+        </a>
+    </nav>
+    <div class="signUp-info">
+        <div class="signUp-form">
+            <h2 class="text-main">تأكيد حسابك</h2>
+            <p dir="rtl" class="forgot-paswword-text-2 text-center">لقد ارسلنا رمزا الى بريدك الالكترونى برجاء ادخال هذا <br> الرمز لتأكيد حسابك</p>
+            <form [formGroup]="resetCode" (ngSubmit)="passwordCode()">
+                
+                <div class="form-item pt-2">
+                    <input  type="text" formControlName="resetCode" class="form-control fontAwesome"  dir="rtl">
+                </div>
+                <button type="submit" class="main-btn btn mt-4" >التالي</button>
+                <button class="re-send-code">اعادة ارسال الرمز</button>
+            </form>
+            </div>
+            
+        <div class="signUp-img position-relative">
+            <div class="elipse-2 position-absolute" ></div>
+            <img class="img" src="./assets/images/cuate.webp" alt="login-image">
+        </div>
+    </div>
+    <div class="elipse position-absolute" ></div>
+    
+
+    
+        <div *ngIf="isLoading" class="loading">
+            <div class="flex">
+            <div class="loader"></div>
+            </div>
+            <div class="load-text">Loading...</div>
+        </div>
+</section>

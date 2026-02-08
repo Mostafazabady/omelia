@@ -1,0 +1,214 @@
+.section-1 {
+    width: 100%;
+    height: 100%;
+}
+
+.home-contain {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    position: relative;
+}
+
+
+
+.home-image img {
+    width: 100%;
+    height: 100%;
+}
+
+.home-info h2,
+.home-section-3-contain h3 {
+    font-family: "Tajawal";
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 36.57px;
+    text-align: center;
+    color: rgba(154, 105, 216, 1);
+}
+
+.home-info p {
+    font-family: "Tajawal";
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 30.48px;
+    text-align: center;
+    color: #37474FB2;
+    max-width: 470px;
+}
+
+
+.home-circle-1 {
+    position: absolute;
+    width: 378.9px;
+    height: 348px;
+    border-radius: 50%;
+    top: 118px;
+    left: 60px;
+    background: linear-gradient(314.34deg, rgba(219, 166, 247, 0.08) 13.8%, rgba(154, 105, 216, 0.1) 68.06%);
+    box-shadow: 0px 4px 10px 0px #9A69D84D;
+    z-index: 0;
+}
+
+.home-circle-2 {
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    top: 110px;
+    left: 475px;
+    background: linear-gradient(314.34deg, rgba(219, 166, 247, 0.08) 13.8%, rgba(154, 105, 216, 0.1) 68.06%);
+    box-shadow: 0px 4px 10px 0px #9A69D84D;
+    z-index: 0;
+
+}
+
+.home-circle-3 {
+    position: absolute;
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    top: 255px;
+    left: 495px;
+    background: linear-gradient(314.34deg, rgba(219, 166, 247, 0.08) 13.8%, rgba(154, 105, 216, 0.1) 68.06%);
+    box-shadow: 0px 4px 10px 0px #9A69D84D;
+    z-index: 0;
+
+}
+
+
+
+
+//section-2
+
+.section-2 {
+    background-color: #DBA6F733;
+    width: 100%;
+    height: 100%;
+}
+
+
+.home-section-2-contain {
+    padding: 30px;
+}
+
+.section-2-card1,
+.section-2-card2 {
+    width: 100%;
+    height: 360px;
+    border-radius: 20px;
+    padding: 30px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 50px 0px #9A69D880;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.section-2-card1 h3,
+.section-2-card2 h3 {
+    font-family: "Tajawal";
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #9A69D8;
+}
+
+.section-2-card1 p,
+.section-2-card2 p {
+    font-family: "Tajawal";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 20px;
+    align-items: right;
+}
+
+.section-2-card1 img,
+.section-2-card2 img {
+    border-bottom: 1px solid #DBA6F7;
+    margin-bottom: 25px;
+    width: 100%;
+    min-height: 70%;
+}
+
+
+//section-3
+
+.home-section-3-contain {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.home-section-3-contain p {
+    font-family: "Tajawal";
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    text-align: center;
+    color: #37474FB2;
+    max-width: 313px;
+    margin: auto;
+    padding-bottom: 20px;
+}
+
+.home-section-3-btn {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+}
+
+.home-section-3-btn button {
+    margin-bottom: 12px;
+}
+
+
+
+
+@media (max-width: 868px) {
+    .home-contain {
+        flex-direction: column;
+        row-gap: 50px;
+    }
+
+    .home-circle-1 {
+        width: 182px;
+        height: 182px;
+        top: 118px;
+        left: 60px;
+    }
+
+    .home-circle-2 {
+        width: 90px;
+        height: 90px;
+        ;
+        top: 90px;
+        left: 268px;
+    }
+
+    .home-circle-3 {
+        width: 50px;
+        height: 50px;
+        top: 205px;
+        left: 284px;
+    }
+
+    .home-section-3-contain {
+        flex-direction: column;
+    }
+
+    .home-section-img {
+        padding: 20px;
+    }
+
+    .section-3 img {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+
+}

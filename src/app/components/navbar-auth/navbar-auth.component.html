@@ -1,0 +1,60 @@
+<header>
+    <nav class="navbar main-navbar navbar-expand-md navbar-light color-nav rounded-bottom-5">
+        <div class="container">
+            <a class="navbar-brand" routerLink="/home"><img loading="lazy" class="logo" src="./assets/images/logo.webp" alt="لوجو التطبيق عبارة عن بغبغاء"><img loading="lazy" class="logo"
+                    src="./assets/images/omelia.webp" alt="لوجو التطبيق عبارة عن كلمة اوميليا"></a>
+    
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+                aria-label="Toggle navigation" (click)="toggleIcon()">
+                <span *ngIf="!isLocked" class="navbar-toggler-icon"></span>
+                <span *ngIf="isLocked" class="fa-solid fa-x"></span> <!-- أيقونة القفل -->
+            </button>
+    
+            <div class="collapse navbar-collapse" id="collapsibleNavId">
+    
+                <ul class="navbar-nav m-sm-auto mt-2 mt-lg-0" dir="rtl">
+                    <li class="nav-item">
+                        <a class="nav-link" routerLinkActive="active-link" routerLink="/home">{{"الرئيسية" |
+                            translate}}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLinkActive="active-link" routerLink="/Register-a-case">{{"تسجيل حالة" | translate}}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLinkActive="active-link" routerLink="/follow-up-Allcases">{{"متابعة حالة" | translate}}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLinkActive="active-link" routerLink="/who-we-are">{{"من نحن" | translate}} </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLinkActive="active-link" routerLink="/contact-us">{{"تواصل معنا" | translate}}</a>
+                    </li>
+    
+                </ul>
+                <div class="dropdown">
+                    <button class="border-0 bg-transparent dropdown-toggle mx-5" type="button" id="triggerId"
+                        data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <i class="fas fa-gears"></i>
+                    </button>
+                    <div class="dropdown-menu" aria-labelledby="triggerId">
+                        <a class="dropdown-item main-color" routerLinkActive="active-link" routerLink="/modify-doctor-profile"> <i
+                                class="fas fa-user-doctor px-2"></i>تعديل المعلومات الشخصية </a>
+                        <div class="dropdown-divider"></div>
+                        <div class="lang d-flex justify-content-center">
+                            <div class="lang-icon"><i class="fa-solid fa-globe main-color"></i></div>
+                            <div class="language">
+                                <button (click)="switchLanguage('en')">English</button>
+                                <button (click)="switchLanguage('ar')">العربية</button>
+                            </div>
+                        </div>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item main-color text-center out" routerLinkActive="active-link"  (click)="signOut()" ><i
+                                class="fas fa-sign-out px-2"></i>تسجيل الخروج </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+

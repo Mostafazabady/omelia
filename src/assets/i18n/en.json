@@ -1,0 +1,22 @@
+{
+    "الرئيسية" : "Home",
+    "تسجيل حالة" : "Register a case",
+    "متابعة حالة" : "Follow up case",
+    "من نحن" : "Who We Are",
+    "تواصل معنا" : "Contact Us",
+    "مرحباً بك في اوميليا": "Welcome to Omilia",
+    "سوف نساعدك في تشخيص المرضى وعلاج اضطرابات النطق لديهم من خلال مجموعة من الاختبارات والتمارين الخاصة": "We will help you diagnose patients and treat speech disorders through a set of specialized tests and exercises.",
+    "التلعثم": "Stuttering",
+    "احد اضطرابات الكلام التى تعوق تدفق الكلام بشكل طبيعى وهو مشكلة يعانى منها الشخص الذى يتحدث حيث يتردد او يكرر مقاطع او كلمات او عبارات معينة": "A speech disorder that disrupts the natural flow of speech, causing the speaker to hesitate or repeat syllables, words, or phrases",
+    "اللثغة": "Lisp",
+    "احد اضطرابات الكلام التى يكون فيها الشخص غير قادر على نطق اصوات محدده مثل (الصاد- السين- الزاي- الراء- القاف- الكاف- الخ) و استبدلالها بأحرف اخرى": "A speech disorder where a person is unable to pronounce specific sounds such as (S, Z, R, Q, K, Kh) and substitutes them with other letters",
+    "هيا لنبدأ رحلتنا معا": "Let's start our journey together",
+    "يمكنك تسجيل حالات جديدة ومتابعة الحالات الخاصة بك": "You can record new cases and monitor your own cases.",
+    "تسجيل حالة جديدة" : "Record a new case",
+    "نتيجة اختبار التلعثم" : "Stuttering test result",
+    "نتيجة اختبار اللثغة" : "Lisp test result",
+    "الحروف  الذى يوجد فيها لثغة لديك" : "The letters you have a lisp with"
+}
+
+
+

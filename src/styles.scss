@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Arabic:wght@100..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Arabic:wght@100..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+html[lang="ar"] {
+  font-family: "Tajawal", sans-serif;
+  /* للغة العربية */
+}
+
+html[lang="en"] {
+  font-family: "Comfortaa"
+    /* للغة الإنجليزية */
+}
+
+
+
+
+$main-titles-color : #9A69D8;
+$main-btn-color : #DBA6F7;
+$transition-color :#c368f4;
+$main-subtitles-color :#88888B;
+$main-background-color :#FAFAFA;
+$main-transition :0.8s;
+// $box-shadow-sm:               0 .125rem .25rem #9969d8bd;
+
+
+body {
+  font-family: "Tajawal";
+  background-color: $main-background-color;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+
+::-webkit-scrollbar {
+  width: 10px;
+
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(203, 172, 203);
+  border-radius: 5px;
+}
+
+
+
+
+
+// .main-btn {
+//   width: 300px;
+//   height: 45px;
+//   border-radius: 15px;
+//   background-color: $main-btn-color;
+//   color: #ffffff;
+//   font-weight: 600;
+//   transition: $main-transition ease;
+//   z-index: 99999999;
+//   }
+
+.main-btn {
+  width: 300px;
+  height: 45px;
+  font-weight: 600;
+  border-radius: 20px;
+  background: linear-gradient(0deg, #DBA6F7 0%, #9A69D8 100%);
+  box-shadow: 0px 4px 10px 0px #9A69D840;
+  transition: $main-transition ease;
+  z-index: 99999999;
+  color: #f1f1f1;
+}
+
+.main-btn:hover {
+  background-color: $transition-color;
+  transform: scale(0.9);
+}
+
+.next-btn {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+
+
+
+.elipse-3 {
+  width: 537.05px;
+  height: 501.94px;
+  top: -82.17px;
+  left: -135.84px;
+  position: absolute;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+  background: linear-gradient(125.64deg, rgba(225, 196, 255, 0) -19.31%, rgba(225, 196, 255, 0) -19.3%, #E1C4FF -19.29%, rgba(225, 196, 255, 0.482487) 37.16%, rgba(225, 196, 255, 0) 89.78%);
+
+}
+
+.elipse-4 {
+  width: 537.05px;
+  height: 501.94px;
+  bottom: 1%;
+  left: 75%;
+  position: absolute;
+  border-radius: 50%;
+  transform: rotate(-44.6°);
+  background: linear-gradient(122.93deg, rgba(225, 196, 255, 0) -64.56%, rgba(225, 196, 255, 0) -64.54%, #E1C4FF -64.53%, rgba(225, 196, 255, 0.482487) -40.66%, rgba(225, 196, 255, 0) 85.92%);
+  overflow: hidden;
+
+
+}
+
+.main-color {
+  color: $main-titles-color;
+}
+
+.text-main {
+  color: $main-titles-color;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: 0em;
+  text-align: center;
+}
+
+
+// start navBar-----------------------------------
+
+nav {
+  z-index: 999999999999999;
+}
+
+.logo {
+  width: 35PX;
+  height: 100%;
+}
+
+.main-navbar {
+  box-shadow: 0px 4px 15px 0px #9A69D880;
+
+}
+
+.nav-link {
+  color: $main-titles-color;
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 21.94px;
+  text-align: center;
+  margin-left: 40px;
+}
+
+.active-link:active {
+  background-color: #DBA6F7;
+  border-radius: 50px;
+}
+
+.nav-link:hover {
+  background-color: #DBA6F7;
+  border-radius: 5px;
+}
+
+.nav-link:focus,
+.active-link:focus {
+  background-color: #DBA6F7;
+  border-radius: 50px;
+}
+
+
+.dropdown-item.active,
+.dropdown-item:active {
+  color: black;
+  text-decoration: none;
+  background-color: #DBA6F7;
+}
+
+
+.dropdown-item:focus,
+.dropdown-item:hover {
+  color: var(--bs-dropdown-link-hover-color);
+  background-color: #E1C4FF;
+}
+
+
+body[dir="rtl"] {
+  text-align: right;
+}
+
+body[dir="ltr"] {
+  text-align: left;
+}
+
+
+
+select#language {
+  border: none;
+  outline: none;
+}
+
+.lang {
+  flex-direction: column;
+  align-items: center;
+}
+
+.language {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.language button {
+  outline: none;
+  border: none;
+  background: transparent;
+  color: #9A69D8;
+}
+
+.language button:hover {
+
+  color: #c9bcda;
+}
+
+
+
+button.navbar-toggler.d-lg-none.collapsed:focus-visible {
+  border: none;
+  outline: none;
+}
+
+button.navbar-toggler {
+  box-shadow: none !important;
+  outline: none;
+  border: none;
+}
+
+button.navbar-toggler.d-lg-none.collapsed,
+.navbar-toggler {
+  border: none;
+  outline: none;
+  box-shadow: none !important;
+}
+
+.color-nav {
+  background-color: #FFFFFF;
+  ;
+}
+
+
+.active-link {
+  background-color: #DBA6F7;
+  border-radius: 50px;
+}
+
+.out {
+  cursor: pointer;
+}
+
+//start footer
+
+footer {
+  background: #DBA6F733;
+  padding: 25px;
+}
+
+footer h3 {
+  font-family: Montserrat;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 30.48px;
+  text-align: center;
+  color: #9A69D8;
+
+}
+
+footer p {
+  margin: 0;
+  font-family: Montserrat;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24.13px;
+  text-align: center;
+  color: #88888B;
+  padding-top: 20px;
+}
+
+.footer-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0 0;
+}
+
+footer a i {
+  width: 50px;
+  height: 50px;
+  background-color: #FAFAFA;
+  color: #9A69D8;
+  padding: 18px;
+  border-radius: 50%;
+  margin-right: 13px;
+  transition: 0.7s ease;
+}
+
+footer a i:hover {
+  background-color: #9A69D8;
+  color: #FAFAFA;
+  border-radius: 0;
+}
+
+.footer-line {
+  width: 300px;
+  height: 1px;
+  background-color: #9A69D8;
+  margin: auto;
+}
+
+//end footer
+
+
+//start regester case form
+//font awesome for icon in placeholder
+.fontAwesome {
+  font-family: Helvetica, 'FontAwesome', sans-serif;
+}
+
+input {
+  height: 45px;
+  border-radius: 15px;
+  border: 1px solid rgba(154, 105, 216, 1)
+}
+
+input::placeholder {
+  color: rgb(0, 0, 175)
+}
+
+.form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: rgba(154, 105, 216, 1);
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(153, 105, 216, 0.404)
+}
+
+
+//end regester case form
